@@ -109,6 +109,12 @@ section{padding:48px 0}
 .card h3{margin:0;font-size:20px;letter-spacing:-.01em}
 .card .head{display:flex;align-items:center;gap:12px}
 .card .logo{width:44px;height:44px;flex:none;object-fit:contain;border-radius:10px}
+.card .logo-ico{display:grid;place-items:center;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line))}
+.card .logo-ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card .logo-stack{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}
+.card .wordmark{width:120px;height:auto}
+.wm-light,:root[data-theme="light"] .wm-dark{display:none}
+:root[data-theme="light"] .wm-light{display:block}
 .card p{margin:0;color:var(--muted);font-size:15px}
 .card ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:14px}
 .card li{padding-left:18px;position:relative;margin:3px 0}
@@ -311,7 +317,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/desktop/</b>ortofrutta</span><span>electron</span></div>
         <div class="body">
-          <div class="head"><img class="logo" src="loghi/ortofrutta.png" alt="" width="44" height="44" loading="lazy"><h3><span class="it">Gestionale ortofrutticolo</span><span class="en">Fruit &amp; vegetable wholesale manager</span></h3></div>
+          <div class="head"><div class="logo-stack"><img class="logo" src="loghi/ortofrutta.png" alt="" width="44" height="44" loading="lazy"><img class="wordmark wm-dark" src="loghi/kof-scritta-scuro.png" alt="The King Of Fruits" width="120" height="19"><img class="wordmark wm-light" src="loghi/kof-scritta-chiaro.png" alt="The King Of Fruits" width="120" height="19"></div><h3><span class="it">Gestionale ortofrutticolo</span><span class="en">Fruit &amp; vegetable wholesale manager</span></h3></div>
           <p class="it">Acquisti, vendite, clienti, fornitori e documenti per un'azienda di ingrosso ortofrutta, con gestione di più società e utenti.</p>
           <p class="en">Purchases, sales, customers, suppliers and documents for a produce wholesaler, with multi-company and multi-user support.</p>
           <div class="tags"><span class="tag">electron</span><span class="tag">sqlite</span><span class="tag">javascript</span></div>
@@ -320,7 +326,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/desktop/</b>compravendita</span><span>electron</span></div>
         <div class="body">
-          <div class="head"><img class="logo" src="loghi/compravendita.png" alt="" width="44" height="44" loading="lazy"><h3><span class="it">Gestionale compravendita</span><span class="en">Trading &amp; orders manager</span></h3></div>
+          <div class="head"><span class="logo logo-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.7 4.73a2 2 0 0 0 2 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></svg></span><h3><span class="it">Gestionale compravendita</span><span class="en">Trading &amp; orders manager</span></h3></div>
           <p class="it">Ordini, prezzi, spedizioni e consegne per un'attività di e-commerce. Versione portatile che gira anche da chiavetta USB.</p>
           <p class="en">Orders, pricing, shipping and deliveries for an e-commerce business. Portable build that runs from a USB stick.</p>
           <div class="tags"><span class="tag">electron</span><span class="tag">sql.js</span><span class="tag">javascript</span></div>
@@ -349,7 +355,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/web/</b>e-commerce</span><span>java + react</span></div>
         <div class="body">
-          <div class="head"><img class="logo" src="loghi/e-commerce.png" alt="" width="44" height="44" loading="lazy"><h3>Sito web e-commerce</h3></div>
+          <div class="head"><span class="logo logo-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span><h3>Sito web e-commerce</h3></div>
           <p class="it">Negozio online completo: catalogo, carrello, ordini e area riservata. API REST in Java e interfaccia in React.</p>
           <p class="en">Full online store: catalogue, cart, orders and user area. Java REST API with a React frontend.</p>
           <ul class="it"><li>Autenticazione JWT con Spring Security</li><li>Immagini su Cloudinary, email transazionali con SendGrid</li><li>Database relazionale con JPA, deploy in Docker</li></ul>
