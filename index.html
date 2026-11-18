@@ -107,6 +107,8 @@ section{padding:48px 0}
 .card .path b{color:var(--accent);font-weight:500}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card h3{margin:0;font-size:20px;letter-spacing:-.01em}
+.card .head{display:flex;align-items:center;gap:12px}
+.card .logo{width:44px;height:44px;flex:none;object-fit:contain;border-radius:10px}
 .card p{margin:0;color:var(--muted);font-size:15px}
 .card ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:14px}
 .card li{padding-left:18px;position:relative;margin:3px 0}
@@ -309,7 +311,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/desktop/</b>ortofrutta</span><span>electron</span></div>
         <div class="body">
-          <h3><span class="it">Gestionale ortofrutticolo</span><span class="en">Fruit &amp; vegetable wholesale manager</span></h3>
+          <div class="head"><img class="logo" src="loghi/ortofrutta.png" alt="" width="44" height="44" loading="lazy"><h3><span class="it">Gestionale ortofrutticolo</span><span class="en">Fruit &amp; vegetable wholesale manager</span></h3></div>
           <p class="it">Acquisti, vendite, clienti, fornitori e documenti per un'azienda di ingrosso ortofrutta, con gestione di più società e utenti.</p>
           <p class="en">Purchases, sales, customers, suppliers and documents for a produce wholesaler, with multi-company and multi-user support.</p>
           <div class="tags"><span class="tag">electron</span><span class="tag">sqlite</span><span class="tag">javascript</span></div>
@@ -318,7 +320,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/desktop/</b>compravendita</span><span>electron</span></div>
         <div class="body">
-          <h3><span class="it">Gestionale compravendita</span><span class="en">Trading &amp; orders manager</span></h3>
+          <div class="head"><img class="logo" src="loghi/compravendita.png" alt="" width="44" height="44" loading="lazy"><h3><span class="it">Gestionale compravendita</span><span class="en">Trading &amp; orders manager</span></h3></div>
           <p class="it">Ordini, prezzi, spedizioni e consegne per un'attività di e-commerce. Versione portatile che gira anche da chiavetta USB.</p>
           <p class="en">Orders, pricing, shipping and deliveries for an e-commerce business. Portable build that runs from a USB stick.</p>
           <div class="tags"><span class="tag">electron</span><span class="tag">sql.js</span><span class="tag">javascript</span></div>
@@ -333,9 +335,21 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
     <p class="sub"><span class="it">Applicazioni web complete, backend e frontend.</span><span class="en">Complete web applications, backend and frontend.</span></p>
     <div class="grid">
       <article class="card">
+        <div class="path"><span><b>~/web/</b>digitalworkitalia</span><span class="badge">● live</span></div>
+        <div class="body">
+          <div class="head"><img class="logo" src="loghi/digitalworkitalia.png" alt="" width="44" height="44" loading="lazy"><h3>DigitalWorkItalia</h3></div>
+          <p class="it">Marketplace di servizi digitali da remoto: il cliente descrive il progetto e riceve fino a 7 preventivi da freelance di tutta Italia, li confronta, chatta e sceglie.</p>
+          <p class="en">Marketplace for remote digital services: clients describe their project and get up to 7 quotes from freelancers across Italy, then compare, chat and choose.</p>
+          <ul class="it"><li>Questionari guidati per 45 servizi, ricerca anche per sinonimi</li><li>Chat integrata e recensioni solo da clienti reali</li><li>Pagamenti con Stripe, API documentate con Swagger, deploy in Docker</li></ul>
+          <ul class="en"><li>Guided questionnaires for 45 services, synonym-aware search</li><li>Built-in chat and reviews from verified clients only</li><li>Stripe payments, Swagger-documented API, Docker deployment</li></ul>
+          <div class="links"><a href="https://digitalworkitalia.it/" target="_blank" rel="noopener">digitalworkitalia.it ↗</a></div>
+          <div class="tags"><span class="tag">java-17</span><span class="tag">spring-boot</span><span class="tag">react</span><span class="tag">postgresql</span><span class="tag">stripe</span></div>
+        </div>
+      </article>
+      <article class="card">
         <div class="path"><span><b>~/web/</b>e-commerce</span><span>java + react</span></div>
         <div class="body">
-          <h3>Sito web e-commerce</h3>
+          <div class="head"><img class="logo" src="loghi/e-commerce.png" alt="" width="44" height="44" loading="lazy"><h3>Sito web e-commerce</h3></div>
           <p class="it">Negozio online completo: catalogo, carrello, ordini e area riservata. API REST in Java e interfaccia in React.</p>
           <p class="en">Full online store: catalogue, cart, orders and user area. Java REST API with a React frontend.</p>
           <ul class="it"><li>Autenticazione JWT con Spring Security</li><li>Immagini su Cloudinary, email transazionali con SendGrid</li><li>Database relazionale con JPA, deploy in Docker</li></ul>
@@ -355,7 +369,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/apps/</b>faith-friend</span><span class="badge">● live</span></div>
         <div class="body">
-          <h3>Faith Friend</h3>
+          <div class="head"><img class="logo" src="loghi/faith-friend.png" alt="" width="44" height="44" loading="lazy"><h3>Faith Friend</h3></div>
           <p class="it">Compagno di lettura biblica con chat AI, anche a voce, e versetti del giorno scelti per tema.</p>
           <p class="en">Bible companion with an AI chat (voice included) and daily verses chosen by theme.</p>
           <ul class="it"><li>Messaggi vocali che non vanno mai persi, con riprova</li><li>Risposte nella lingua dell'utente (it/en)</li><li>Pagamenti con Stripe</li></ul>
@@ -368,7 +382,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/apps/</b>livewin</span><span class="badge">● live</span></div>
         <div class="body">
-          <h3>LiveWin</h3>
+          <div class="head"><img class="logo" src="loghi/livewin.png" alt="" width="44" height="44" loading="lazy"><h3>LiveWin</h3></div>
           <p class="it">Monitoraggio in tempo reale di eventi sportivi: importa i dati da più piattaforme esterne, li incrocia con un feed di risultati live e ricalcola gli importi a ogni aggiornamento, con notifica push istantanea.</p>
           <p class="en">Real-time sports event tracking: imports data from several external platforms, matches it against a live results feed and recomputes amounts on every update, with instant push notifications.</p>
           <ul class="it"><li>Motore di calcolo combinatorio validato contro l'Excel originale</li><li>Elaborazione lato server su Cloud Functions + notifiche FCM</li><li>Abbonamento Pro, login telefono/email/Google, condivisione via link e QR</li></ul>
@@ -381,7 +395,7 @@ footer .copy{font-family:var(--mono);font-size:12px;margin:0}
       <article class="card">
         <div class="path"><span><b>~/apps/</b>winningbets</span><span class="badge">● live</span></div>
         <div class="body">
-          <h3>WinningBets</h3>
+          <div class="head"><img class="logo" src="loghi/winningbets.png" alt="" width="44" height="44" loading="lazy"><h3>WinningBets</h3></div>
           <p class="it">Motore statistico di previsione sui risultati del calcio, sviluppato da zero (rating attacco/difesa, Elo, vantaggio casalingo per lega), con una chat AI che spiega i dati.</p>
           <p class="en">Statistical forecasting engine for football results, built from scratch (attack/defence ratings, Elo, per-league home advantage), with an AI chat that explains the data.</p>
           <ul class="it"><li>Motore predittivo calibrato con backtest (RPS, log-loss, Brier)</li><li>Chat AI con regole di sicurezza lato server</li><li>Bilingue italiano/inglese, pubblicità e abbonamenti</li></ul>
